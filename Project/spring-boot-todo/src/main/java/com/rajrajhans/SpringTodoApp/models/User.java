@@ -6,7 +6,9 @@ import javax.persistence.*;
 import java.util.Objects;
 import java.util.Set;
 
-@Entity                             // Telling Hibernate that this is a entity class
+@Entity// Telling Hibernate that this is a entity class
+@Table(name = "app_user")
+
 public class User {
 
     @Id                             // Telling Hibernate that "id" property is the primary key

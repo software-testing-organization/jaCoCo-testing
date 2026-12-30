@@ -30,7 +30,7 @@ public class UserController {
     }
 
     @RequestMapping(method = RequestMethod.DELETE, value = "/users/{user_id}")
-    public void updateUser(@PathVariable Long user_id){
+    public void deleteUser(@PathVariable Long user_id){
         userService.deleteUser(user_id);
     }
 

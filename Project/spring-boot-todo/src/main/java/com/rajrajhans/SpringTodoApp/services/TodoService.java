@@ -30,9 +30,11 @@ public class TodoService {
         return res.orElse(null);
     }
 
+    //weak security, no id check for author
     public void addTodo(Todo todo){
         todoRepo.save(todo);
     }
+
 
     public void updateTodo(Long id, Todo todo){
         todo.setId(id);
